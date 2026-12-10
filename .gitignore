@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+thetas.json
+.vscode/
+.DS_Store

@@ -36,8 +36,8 @@ def main() -> None:
 
     m = len(mileages)
     theta0, theta1 = 0.0, 0.0
-    total_iterations = 1001
-    learning_rate = 0.5
+    total_iterations = 100001
+    learning_rate = 1
 
     for i in range(total_iterations):
         sum0: float = 0
@@ -67,7 +67,7 @@ def main() -> None:
 
     with open("thetas.json", "w") as f:
         json.dump(
-            {"theta0": final_theta0, "tetha1": final_theta1}, f, indent=4)
+            {"theta0": final_theta0, "theta1": final_theta1}, f, indent=4)
 
 
 if __name__ == "__main__":
