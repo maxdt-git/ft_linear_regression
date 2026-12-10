@@ -71,5 +71,4 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    # print(extract_csv("data.csv"))
     main()
